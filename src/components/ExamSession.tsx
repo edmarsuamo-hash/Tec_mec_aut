@@ -10,9 +10,7 @@ import {
   FileText,
   Calculator,
   BarChart3,
-  Target,
-  CheckCircle2,
-  X
+  Target
 } from 'lucide-react';
 import type { AssessmentQuestion } from '../data/questions_full';
 import type { ExamConfig } from './ExamGenerator';
@@ -33,7 +31,7 @@ export interface ExamAnswer {
   timeSpent: number;
 }
 
-export function ExamSession({ questions, config, onFinish, onCancel }: ExamSessionProps) {
+export function ExamSession({ questions, config, onFinish }: ExamSessionProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<ExamAnswer[]>(
     questions.map((q, i) => ({
@@ -45,7 +43,6 @@ export function ExamSession({ questions, config, onFinish, onCancel }: ExamSessi
   );
   const [timeRemaining, setTimeRemaining] = useState(config.timeLimit * 60);
   const [showConfirmFinish, setShowConfirmFinish] = useState(false);
-  const [startTime] = useState(Date.now());
 
   // Timer
   useEffect(() => {

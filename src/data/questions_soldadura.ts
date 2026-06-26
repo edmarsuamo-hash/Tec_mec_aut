@@ -525,6 +525,41 @@ export const soldaduraQuestionsAnalysis: QuestionAnalysis[] = [
     difficulty: 'medium',
     module: 'soldadura',
     tags: ['TIG', 'alumínio', 'seleção de processo']
+  },
+  {
+    type: 'analysis',
+    id: 'sold-ana-006',
+    scenario: 'Uma estrutura soldada em aço carbono apresenta fissuras na ZTA após a soldadura. As fissuras aparecem horas depois da solda.',
+    questions: [
+      'Que tipo de fissuração é esta?',
+      'Quais as causas e como prevenir?'
+    ],
+    expectedAnswers: [
+      'Tipo: Fissuração a frio (cold cracking) ou fissuração induzida por hidrogénio',
+      'Causas: hidrogénio difusível, microestrutura frágil (martensita), tensões residuais elevadas',
+      'Prevenção: usar elétrodos de baixo hidrogénio, pré-aquecimento, controlar arrefecimento, tratamento pós-soldadura'
+    ],
+    maxScore: 25,
+    difficulty: 'hard',
+    module: 'soldadura',
+    tags: ['fissuração a frio', 'hidrogénio', 'ZTA']
+  },
+  {
+    type: 'analysis',
+    id: 'sold-ana-007',
+    scenario: 'Na soldadura MIG/MAG de aço inoxidável, o cordão apresenta coloração escura e perda de resistência à corrosão.',
+    questions: [
+      'Qual a causa deste problema?',
+      'Que medidas devem ser tomadas?'
+    ],
+    expectedAnswers: [
+      'Causa: oxidação por proteção gasosa insuficiente, caudal de gás inadequado, ou contaminação',
+      'Medidas: verificar caudal de gás (12-18 L/min), usar gás adequado (Ar+2%O2 ou Ar+CO2), limpar superfície, verificar bocal e difusor'
+    ],
+    maxScore: 20,
+    difficulty: 'medium',
+    module: 'soldadura',
+    tags: ['MIG/MAG', 'inoxidável', 'proteção gasosa']
   }
 ];
 

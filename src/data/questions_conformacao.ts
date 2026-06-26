@@ -687,6 +687,40 @@ export const conformacaoQuestionsAnalysis: QuestionAnalysis[] = [
     difficulty: 'medium',
     module: 'conformacao',
     tags: ['estampagem', 'defeitos', 'enrugamento']
+  },
+  {
+    type: 'analysis',
+    id: 'conf-ana-006',
+    scenario: 'Uma empresa produz tubos de alumínio por extrusão direta. O cliente reclama que os tubos apresentam variação de espessura ao longo do comprimento.',
+    questions: [
+      'Qual a causa provável da variação de espessura?',
+      'Que medidas podem ser tomadas para corrigir o problema?'
+    ],
+    expectedAnswers: [
+      'Causa: desgaste assimétrico da fieira, temperatura não uniforme do bilete, ou desalinhamento do pistão',
+      'Medidas: verificar e substituir fieira, garantir aquecimento uniforme do bilete, alinhar sistema de extrusão, controlar velocidade do pistão'
+    ],
+    maxScore: 20,
+    difficulty: 'hard',
+    module: 'conformacao',
+    tags: ['extrusão', 'defeitos', 'qualidade']
+  },
+  {
+    type: 'analysis',
+    id: 'conf-ana-007',
+    scenario: 'Na produção de uma chapa estampada, observa-se que a peça final apresenta orelhas (earing) nas bordas.',
+    questions: [
+      'O que causa o fenómeno de orelhas na estampagem?',
+      'Como pode ser minimizado este defeito?'
+    ],
+    expectedAnswers: [
+      'Causa: anisotropia do material laminado - o material tem propriedades diferentes em direções diferentes devido à orientação dos grãos',
+      'Minimização: usar material com menor anisotropia, otimizar a forma do blank, ajustar a força do sujeitador, usar lubrificação adequada'
+    ],
+    maxScore: 20,
+    difficulty: 'hard',
+    module: 'conformacao',
+    tags: ['estampagem', 'anisotropia', 'defeitos']
   }
 ];
 

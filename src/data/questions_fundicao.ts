@@ -479,6 +479,40 @@ export const fundicaoQuestionsAnalysis: QuestionAnalysis[] = [
     difficulty: 'medium',
     module: 'fundicao',
     tags: ['choco', 'defeitos', 'análise']
+  },
+  {
+    type: 'analysis',
+    id: 'fund-ana-006',
+    scenario: 'Uma fundição de alumínio por gravidade em molde permanente apresenta porosidade generalizada nas peças. O cliente exige peças estanques.',
+    questions: [
+      'Quais as possíveis causas da porosidade?',
+      'Que soluções podem ser implementadas para eliminar a porosidade?'
+    ],
+    expectedAnswers: [
+      'Causas: temperatura de vazamento muito alta, gás dissolvido no metal, ventilação insuficiente do molde, turbulência durante o vazamento',
+      'Soluções: desgaseificar o metal antes do vazamento, reduzir temperatura de vazamento, melhorar ventilação do molde, usar vazamento mais suave'
+    ],
+    maxScore: 25,
+    difficulty: 'hard',
+    module: 'fundicao',
+    tags: ['porosidade', 'alumínio', 'qualidade']
+  },
+  {
+    type: 'analysis',
+    id: 'fund-ana-007',
+    scenario: 'Peças fundidas em areia verde apresentam inclusões de areia na superfície e dimensões fora de tolerância.',
+    questions: [
+      'Diagnostique as causas prováveis.',
+      'Proponha um plano de ação corretiva.'
+    ],
+    expectedAnswers: [
+      'Causas: compactação inadequada da areia, velocidade de vazamento excessiva, areia com baixa resistência, molde mal acabado',
+      'Ações: ajustar compactação da areia, reduzir velocidade de vazamento, verificar qualidade da areia (teor de humidade, argila), melhorar acabamento do molde'
+    ],
+    maxScore: 20,
+    difficulty: 'medium',
+    module: 'fundicao',
+    tags: ['areia verde', 'defeitos', 'qualidade']
   }
 ];
 

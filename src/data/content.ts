@@ -481,6 +481,41 @@ const conformacaoModule: Module = {
       answer: 1,
       explanation: "Processos near net shape alcançam a geometria final com pouca ou nenhuma maquinação subsequente.",
       difficulty: "hard"
+    },
+    {
+      question: "No forjamento em matriz fechada, o que é a rebarba?",
+      options: ["Material que preenche a cavidade", "Excesso que sai pela linha de junta", "Lubrificante residual", "Camada de óxido"],
+      answer: 1,
+      explanation: "A rebarba é o excesso de material que sai pela linha de junta das matrizes.",
+      difficulty: "medium"
+    },
+    {
+      question: "Qual a temperatura típica de trabalho a quente para aços?",
+      options: ["200-400°C", "500-700°C", "900-1250°C", "1400-1600°C"],
+      answer: 2,
+      explanation: "O trabalho a quente para aços ocorre tipicamente entre 900-1250°C, acima da temperatura de recristalização.",
+      difficulty: "hard"
+    },
+    {
+      question: "O que caracteriza a extrusão indireta?",
+      options: ["Pistão e material movem-se no mesmo sentido", "Pistão oco, material move-se em sentido contrário", "Material é puxado pela fieira", "Usa rolos compressores"],
+      answer: 1,
+      explanation: "Na extrusão indireta, o pistão é oco e o material move-se em sentido contrário ao pistão.",
+      difficulty: "hard"
+    },
+    {
+      question: "Qual a principal limitação da trefilagem?",
+      options: ["Alta temperatura necessária", "Área de redução limitada por passe", "Só funciona com alumínio", "Não permite produção contínua"],
+      answer: 1,
+      explanation: "A área de redução por passe é limitada para evitar a ruptura do material.",
+      difficulty: "medium"
+    },
+    {
+      question: "O que é o Springback na quinagem?",
+      options: ["Retorno elástico após dobra", "Rutura da chapa", "Aquecimento da ferramenta", "Lubrificação da matriz"],
+      answer: 0,
+      explanation: "Springback é o retorno elástico do material após a dobra, que deve ser compensado no ângulo de quinagem.",
+      difficulty: "hard"
     }
   ]
 };
@@ -628,6 +663,48 @@ const fundicaoModule: Module = {
       answer: 2,
       explanation: "A fundição sob pressão permite alta produtividade com ciclos rápidos.",
       difficulty: "easy"
+    },
+    {
+      question: "O que é a sobre-espessura de fundição?",
+      options: ["Camada de tinta", "Material extra para maquinação posterior", "Revestimento do molde", "Camada de óxido"],
+      answer: 1,
+      explanation: "A sobre-espessura é o material extra deixado na peça fundida para ser removido por maquinação.",
+      difficulty: "medium"
+    },
+    {
+      question: "Qual a função do canal de alimentação?",
+      options: ["Resfriar o metal", "Conduzir metal líquido à cavidade", "Extrair gases", "Lubrificar o molde"],
+      answer: 1,
+      explanation: "O canal de alimentação (git) conduz o metal líquido do copo de vazamento até à cavidade do molde.",
+      difficulty: "easy"
+    },
+    {
+      question: "Na fundição centrífuga, a força centrífuga serve para:",
+      options: ["Aquecer o molde", "Compactar o metal contra as paredes", "Acelerar a solidificação", "Remover impurezas"],
+      answer: 1,
+      explanation: "A força centrífuga compacta o metal contra as paredes do molde, produzindo peças densas.",
+      difficulty: "medium"
+    },
+    {
+      question: "O que caracteriza a fundição em areia verde?",
+      options: ["Areia com resina", "Areia húmida sem secagem", "Areia seca em estufa", "Areia com cimento"],
+      answer: 1,
+      explanation: "A areia verde é húmida (mistura de areia, argila e água) e não necessita secagem antes do vazamento.",
+      difficulty: "hard"
+    },
+    {
+      question: "Qual a principal vantagem da fundição em molde permanente?",
+      options: ["Baixo custo do molde", "Reutilização do molde", "Apenas para metais ferrosos", "Não necessita de canais"],
+      answer: 1,
+      explanation: "O molde permanente (metálico) pode ser reutilizado muitas vezes, ao contrário dos moldes de areia.",
+      difficulty: "medium"
+    },
+    {
+      question: "O que são machos na fundição?",
+      options: ["Ferramentas de corte", "Peças inseridas para criar cavidades internas", "Dispositivos de medição", "Suportes do molde"],
+      answer: 1,
+      explanation: "Os machos são inseridos no molde para criar cavidades internas ou formas complexas na peça fundida.",
+      difficulty: "easy"
     }
   ]
 };
@@ -760,6 +837,48 @@ const soldaduraModule: Module = {
       answer: 1,
       explanation: "A soldadura por ponto é um processo de resistência elétrica.",
       difficulty: "easy"
+    },
+    {
+      question: "O que é a ZTA (Zona Termicamente Afetada)?",
+      options: ["Zona de fusão completa", "Região do metal base alterada pelo calor", "Zona de adição de material", "Área de limpeza"],
+      answer: 1,
+      explanation: "ZTA é a região do metal base cujas propriedades foram alteradas pelo calor da soldadura.",
+      difficulty: "medium"
+    },
+    {
+      question: "Qual a função do revestimento no elétrodo SMAW?",
+      options: ["Apenas isolar", "Proteger a poça, estabilizar arco e adicionar elementos", "Apenas decorativa", "Refrigerar"],
+      answer: 1,
+      explanation: "O revestimento protege a poça de fusão, estabiliza o arco e pode adicionar elementos de liga.",
+      difficulty: "medium"
+    },
+    {
+      question: "Na soldadura oxiacetilénica, qual chama é usada para aços?",
+      options: ["Redutora", "Oxidante", "Neutra", "Carburante"],
+      answer: 2,
+      explanation: "A chama neutra (proporção equilibrada O₂/C₂H₂) é a mais usada para soldar aços.",
+      difficulty: "hard"
+    },
+    {
+      question: "O que é soldadura por arco submerso?",
+      options: ["Solda debaixo de água", "Arco coberto por fluxo granulado", "Solda em vácuo", "Solda com gás inerte"],
+      answer: 1,
+      explanation: "No arco submerso, o arco elétrico fica coberto por uma camada de fluxo granulado.",
+      difficulty: "hard"
+    },
+    {
+      question: "Qual o principal defeito a evitar na soldadura?",
+      options: ["Cor inadequada", "Porosidade e fissuras", "Brilho excessivo", "Peso elevado"],
+      answer: 1,
+      explanation: "Porosidade (gases aprisionados) e fissuras (trincas) são defeitos críticos.",
+      difficulty: "easy"
+    },
+    {
+      question: "O que é soldabilidade?",
+      options: ["Velocidade de solda", "Capacidade de um material ser soldado com qualidade", "Temperatura de fusão", "Tipo de elétrodo"],
+      answer: 1,
+      explanation: "Soldabilidade é a capacidade de um material ser soldado com qualidade e sem defeitos.",
+      difficulty: "medium"
     }
   ]
 };
@@ -839,6 +958,41 @@ const tratamentosModule: Module = {
       answer: 1,
       explanation: "Na anodização, a peça de alumínio é o ânodo (polo positivo).",
       difficulty: "medium"
+    },
+    {
+      question: "Qual a temperatura crítica para aços eutetoides?",
+      options: ["500°C", "723°C", "900°C", "1200°C"],
+      answer: 1,
+      explanation: "A temperatura crítica (A1) para aços eutetoides (0,8% C) é 723°C.",
+      difficulty: "hard"
+    },
+    {
+      question: "O que é normalização?",
+      options: ["Aquecimento e arrefecimento ao ar", "Aquecimento e arrefecimento em água", "Aquecimento e arrefecimento em óleo", "Apenas aquecimento"],
+      answer: 0,
+      explanation: "A normalização consiste em aquecer acima da temperatura crítica e arrefecer ao ar, refinando o grão.",
+      difficulty: "medium"
+    },
+    {
+      question: "Qual a diferença entre cementação e nitruração?",
+      options: ["Nenhuma", "Cementação usa carbono, nitruração usa nitrogénio", "Cementação é a frio", "Nitruração é mais barata"],
+      answer: 1,
+      explanation: "Cementação enriquece a superfície com carbono; nitruração usa nitrogénio e não necessita de têmpera posterior.",
+      difficulty: "hard"
+    },
+    {
+      question: "O que é galvanização?",
+      options: ["Pintura eletrostática", "Revestimento de zinco por imersão a quente", "Deposição de cromo", "Anodização do aço"],
+      answer: 1,
+      explanation: "Galvanização é o revestimento de zinco por imersão a quente para proteção anticorrosiva.",
+      difficulty: "easy"
+    },
+    {
+      question: "Qual o objetivo do recozimento?",
+      options: ["Aumentar dureza", "Eliminar dureza e aliviar tensões", "Criar camada superficial", "Aumentar resistência"],
+      answer: 1,
+      explanation: "O recozimento elimina dureza, melhora usinabilidade e alivia tensões internas.",
+      difficulty: "easy"
     }
   ]
 };
@@ -946,6 +1100,34 @@ const metrologiaModule: Module = {
       answer: 1,
       explanation: "Ajuste com folga significa que o eixo é sempre menor que o furo.",
       difficulty: "easy"
+    },
+    {
+      question: "O que significa IT no sistema ISO?",
+      options: ["Índice Técnico", "International Tolerance", "Inspeção Total", "Instrumento de Teste"],
+      answer: 1,
+      explanation: "IT significa International Tolerance, a qualidade da tolerância no sistema ISO.",
+      difficulty: "medium"
+    },
+    {
+      question: "Qual o instrumento usado para medir rugosidade?",
+      options: ["Paquímetro", "Micrómetro", "Rugosímetro", "Goniómetro"],
+      answer: 2,
+      explanation: "O rugosímetro mede a rugosidade superficial (parâmetros Ra, Rz, Rt).",
+      difficulty: "medium"
+    },
+    {
+      question: "Num ajuste com interferência:",
+      options: ["Eixo < Furo", "Eixo > Furo", "Eixo = Furo", "Há sempre folga"],
+      answer: 1,
+      explanation: "Ajuste com interferência significa que o eixo é sempre maior que o furo.",
+      difficulty: "easy"
+    },
+    {
+      question: "Qual a precisão típica de um paquímetro?",
+      options: ["0,001 mm", "0,01 mm", "0,02 ou 0,05 mm", "0,1 mm"],
+      answer: 2,
+      explanation: "O paquímetro tem precisão típica de 0,02 ou 0,05 mm.",
+      difficulty: "medium"
     }
   ],
   exercises: [
@@ -1056,6 +1238,34 @@ const puncaoModule: Module = {
       options: ["Corte limpo", "Rebarba grande", "Desgaste da ferramenta", "Maior força"],
       answer: 1,
       explanation: "Folga excessiva resulta em grande rebarba na peça cortada.",
+      difficulty: "medium"
+    },
+    {
+      question: "Quais as três fases do corte por punção?",
+      options: ["Corte, dobra, estampagem", "Deformação elástica, plástica e rotura", "Aquecimento, corte, arrefecimento", "Prensagem, corte, extração"],
+      answer: 1,
+      explanation: "O corte por punção ocorre em três fases: deformação elástica, deformação plástica e rotura.",
+      difficulty: "medium"
+    },
+    {
+      question: "Qual a função do extrator?",
+      options: ["Cortar a chapa", "Retirar a chapa da punção após o golpe", "Lubrificar a matriz", "Medir a peça"],
+      answer: 1,
+      explanation: "O extrator retira a chapa da punção após o golpe, evitando que fique presa.",
+      difficulty: "easy"
+    },
+    {
+      question: "A força de corte é proporcional a:",
+      options: ["Apenas à espessura", "Perímetro, espessura e resistência ao corte", "Apenas ao perímetro", "Velocidade da prensa"],
+      answer: 1,
+      explanation: "F = P × s × τc, onde P é o perímetro, s a espessura e τc a resistência ao corte.",
+      difficulty: "hard"
+    },
+    {
+      question: "O que é uma matriz progressiva?",
+      options: ["Matriz que só faz um furo", "Matriz que realiza várias operações em estações diferentes", "Matriz descartável", "Matriz manual"],
+      answer: 1,
+      explanation: "Matrizes progressivas realizam várias operações simultâneas em estações diferentes.",
       difficulty: "medium"
     }
   ]

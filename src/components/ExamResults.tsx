@@ -1,7 +1,6 @@
 import { useState, useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { 
-  Trophy, 
   Clock, 
   CheckCircle2, 
   XCircle, 
@@ -13,8 +12,7 @@ import {
   Target,
   Calculator,
   ChevronDown,
-  ChevronUp,
-  BookOpen
+  ChevronUp
 } from 'lucide-react';
 import type { AssessmentQuestion, QuestionMCQ, QuestionCalc } from '../data/questions_full';
 import type { ExamAnswer } from './ExamSession';
@@ -28,15 +26,7 @@ interface ExamResultsProps {
   onBackToDashboard: () => void;
 }
 
-interface QuestionResult {
-  question: AssessmentQuestion;
-  answer: ExamAnswer;
-  isCorrect: boolean;
-  score: number;
-  maxScore: number;
-}
-
-export function ExamResults({ questions, answers, config, onRestart, onBackToDashboard }: ExamResultsProps) {
+export function ExamResults({ questions, answers, onRestart, onBackToDashboard }: ExamResultsProps) {
   const [expandedQuestion, setExpandedQuestion] = useState<string | null>(null);
   const [activeFilter, setActiveFilter] = useState<'all' | 'correct' | 'incorrect' | 'flagged'>('all');
 
@@ -72,14 +62,10 @@ export function ExamResults({ questions, answers, config, onRestart, onBackToDas
     const mcqResults = results.filter(r => r.question.type === 'mcq');
     const correctMCQ = mcqResults.filter(r => r.isCorrect).length;
     const totalMCQ = mcqResults.length;
-    const mcqScore = mcqResults.reduce((acc, r) => acc + r.score, 0);
-    const mcqMax = mcqResults.reduce((acc, r) => acc + r.maxScore, 0);
-    
     const totalScore = results.reduce((acc, r) => acc + r.score, 0);
     const totalMax = results.reduce((acc, r) => acc + r.maxScore, 0);
     const percentage = totalMax > 0 ? Math.round((totalScore / totalMax) * 100) : 0;
     
-    const flaggedCount = answers.filter(a => a.flagged).length;
     const totalTime = answers.reduce((acc, a) => acc + a.timeSpent, 0);
     
     return {
@@ -89,7 +75,6 @@ export function ExamResults({ questions, answers, config, onRestart, onBackToDas
       totalScore,
       totalMax,
       percentage,
-      flaggedCount,
       totalTime,
       answeredCount: answers.filter(a => a.selectedOption !== undefined || (a.textAnswer && a.textAnswer.trim() !== '')).length
     };
@@ -222,11 +207,6 @@ export function ExamResults({ questions, answers, config, onRestart, onBackToDas
               <div className="text-sm text-slate-400">Respondidas</div>
             </div>
             <div className="bg-white/10 rounded-xl p-4 text-center">
-              <BookOpen className="w-6 h-6 mx-auto mb-2 text-yellow-400" />
-              <div className="text-2xl font-bold">{stats.flaggedCount}</div>
-              <div className="text-sm text-slate-400">Marcadas</div>
-            </div>
-            <div className="bg-white/10 rounded-xl p-4 text-center">
               <Clock className="w-6 h-6 mx-auto mb-2 text-purple-400" />
               <div className="text-2xl font-bold">{formatTime(stats.totalTime)}</div>
               <div className="text-sm text-slate-400">Tempo Total</div>
@@ -266,7 +246,7 @@ export function ExamResults({ questions, answers, config, onRestart, onBackToDas
         {/* Question Review */}
         <div className="space-y-4">
           <h2 className="text-xl font-bold text-slate-800 flex items-center gap-2">
-            <BookOpen className="text-blue-600" />
+            <FileText className="text-blue-600" />
             Revisão das Questões
           </h2>
 
@@ -405,7 +385,7 @@ export function ExamResults({ questions, answers, config, onRestart, onBackToDas
                       {(result.question.type === 'development' || result.question.type === 'comparison' || result.question.type === 'analysis') && (
                         <div className="p-4 bg-yellow-50 rounded-lg">
                           <p className="text-sm font-medium text-yellow-800 mb-2">
-                            <BookOpen size={16} className="inline mr-1" />
+                            <FileText size={16} className="inline mr-1" />
                             Questão de resposta aberta
                           </p>
                           <p className="text-sm text-yellow-700">

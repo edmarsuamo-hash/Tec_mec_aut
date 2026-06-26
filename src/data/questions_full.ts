@@ -611,6 +611,86 @@ export const corteQuestionsMCQ: QuestionMCQ[] = [
     difficulty: 'medium',
     module: 'corte',
     tags: ['furação', 'curso', 'cálculo']
+  },
+  {
+    type: 'mcq',
+    id: 'corte-mcq-036',
+    question: 'Na retificação, o grão abrasivo atua como:',
+    options: [
+      'Lubrificante',
+      'Ferramenta de corte com geometria indefinida',
+      'Refrigerante',
+      'Suporte da peça'
+    ],
+    answer: 1,
+    explanation: 'Na retificação, cada grão abrasivo atua como uma ferramenta de corte com geometria indefinida.',
+    difficulty: 'easy',
+    module: 'corte',
+    tags: ['retificação', 'abrasivo', 'mecanismo']
+  },
+  {
+    type: 'mcq',
+    id: 'corte-mcq-037',
+    question: 'O que é o cavaco postiço (built-up edge)?',
+    options: [
+      'Apara contínua ideal',
+      'Acumulação de material na face de ataque da ferramenta',
+      'Cavaco removido pelo fluido',
+      'Tipo de ferramenta de corte'
+    ],
+    answer: 1,
+    explanation: 'O cavaco postiço é a acumulação de material na face de ataque da ferramenta, comum a baixas velocidades de corte.',
+    difficulty: 'medium',
+    module: 'corte',
+    tags: ['cavaco postiço', 'BUE', 'defeitos']
+  },
+  {
+    type: 'mcq',
+    id: 'corte-mcq-038',
+    question: 'Qual a principal vantagem do metal duro sobre o aço rápido?',
+    options: [
+      'Maior tenacidade',
+      'Maior dureza a quente e resistência ao desgaste',
+      'Menor custo',
+      'Maior flexibilidade'
+    ],
+    answer: 1,
+    explanation: 'O metal duro mantém elevada dureza a altas temperaturas, permitindo velocidades de corte 3-5x superiores ao aço rápido.',
+    difficulty: 'easy',
+    module: 'corte',
+    tags: ['metal duro', 'ferramentas', 'comparação']
+  },
+  {
+    type: 'mcq',
+    id: 'corte-mcq-039',
+    question: 'Na fresagem concordante, a direção de avanço é:',
+    options: [
+      'Contrária à rotação da fresa',
+      'No mesmo sentido da rotação da fresa',
+      'Perpendicular à rotação',
+      'Alternada'
+    ],
+    answer: 1,
+    explanation: 'Na fresagem concordante, o avanço da peça e a rotação da fresa têm o mesmo sentido.',
+    difficulty: 'medium',
+    module: 'corte',
+    tags: ['fresagem', 'concordante', 'sentido']
+  },
+  {
+    type: 'mcq',
+    id: 'corte-mcq-040',
+    question: 'O fluido de corte tem como funções principais:',
+    options: [
+      'Apenas lubrificar',
+      'Refrigerar, lubrificar e remover aparas',
+      'Apenas colorir a peça',
+      'Apenas proteger contra corrosão'
+    ],
+    answer: 1,
+    explanation: 'O fluido de corte refrigera a zona de corte, lubrifica a interface ferramenta-peça e remove as aparas.',
+    difficulty: 'easy',
+    module: 'corte',
+    tags: ['fluido de corte', 'funções', 'lubrificação']
   }
 ];
 
@@ -1171,6 +1251,40 @@ export const corteQuestionsAnalysis: QuestionAnalysis[] = [
     difficulty: 'hard',
     module: 'corte',
     tags: ['planeamento', 'processos', 'precisão']
+  },
+  {
+    type: 'analysis',
+    id: 'corte-ana-006',
+    scenario: 'Durante a fresagem de uma peça de aço AISI 1045, o operador nota vibração excessiva e acabamento superficial rugoso. A fresa tem 6 dentes, diâmetro 50 mm, e está a operar a Vc=120 m/min e fz=0,15 mm/dente.',
+    questions: [
+      'Diagnostique as possíveis causas da vibração.',
+      'Proponha soluções para melhorar o acabamento superficial.'
+    ],
+    expectedAnswers: [
+      'Causas: avanço por dente elevado, rigidez insuficiente do sistema, desgaste da fresa, parâmetros inadequados para acabamento',
+      'Soluções: reduzir fz para 0,05-0,08 mm/dente, verificar fixação da peça e ferramenta, usar fresa afiada, aumentar Vc para 150-180 m/min'
+    ],
+    maxScore: 20,
+    difficulty: 'hard',
+    module: 'corte',
+    tags: ['diagnóstico', 'fresagem', 'vibração']
+  },
+  {
+    type: 'analysis',
+    id: 'corte-ana-007',
+    scenario: 'Uma peça torneada apresenta marcas helicoidais na superfície e rugosidade acima do especificado.',
+    questions: [
+      'Qual a causa mais provável deste defeito?',
+      'Que ações corretivas devem ser tomadas?'
+    ],
+    expectedAnswers: [
+      'Causa: avanço excessivo ou ponta da ferramenta danificada/desgastada',
+      'Ações: reduzir avanço, verificar e substituir pastilha, verificar alinhamento da ferramenta, usar raio de ponta maior'
+    ],
+    maxScore: 15,
+    difficulty: 'medium',
+    module: 'corte',
+    tags: ['diagnóstico', 'torneamento', 'acabamento']
   }
 ];
 
